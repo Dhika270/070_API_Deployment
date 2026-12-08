@@ -12,4 +12,8 @@
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/13c636ce-69e0-4c74-a84b-635bd803ef6f" />
 
+Register
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/952797fe-d5ec-4d95-977d-c230fc43e5be" />
+
+
 
