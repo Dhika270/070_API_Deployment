@@ -27,3 +27,5 @@ Get Komik
 Put Komik
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d6429a4f-84b4-4ef2-9594-b90062973f27" />
 
+Delete Komik
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f039b509-8c2d-43f0-aa25-0f10bb19d06a" />
