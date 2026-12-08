@@ -18,4 +18,7 @@ Register
 Login
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f794c29f-7216-48d6-90ce-24d63ff79308" />
 
+Post Komik
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ea473484-9851-48d2-bd63-cab47dae872a" />
+
 
