@@ -11,6 +11,9 @@ Post Komik
 Get Komik
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/de64ac1f-8ecb-402b-9a8f-1eba0e228e2d" />
 
+Get by id
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3b508d7d-4b37-4462-94ae-6e5bbc85b6a2" />
+
 Put Komik
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d6429a4f-84b4-4ef2-9594-b90062973f27" />
 
