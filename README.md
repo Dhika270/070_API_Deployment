@@ -21,4 +21,6 @@ Login
 Post Komik
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ea473484-9851-48d2-bd63-cab47dae872a" />
 
+Get Komik
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/de64ac1f-8ecb-402b-9a8f-1eba0e228e2d" />
 
